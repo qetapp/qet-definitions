@@ -1,0 +1,622 @@
+# This file contains the canonical list of package definitions for qet.
+# It maps the abstract qet_name to concrete package names across different
+# installation methods like apt, dnf, pacman, snap, npm, etc.
+
+["@cli/ack"]
+description = "A grep-like tool optimized for programmers."
+apt = { package_name = "ack" }
+dnf = { package_name = "ack" }
+pacman = { package_name = "ack" }
+
+["@apps/audacity"]
+description = "A free, open source, cross-platform audio software."
+apt = { package_name = "audacity" }
+dnf = { package_name = "audacity" }
+pacman = { package_name = "audacity" }
+snap = { package_name = "audacity" }
+appimage = { source_url = "https://github.com/audacity/audacity/releases/download/Audacity-3.7.5/audacity-linux-3.7.5-x64-22.04.AppImage" }
+
+["@cloud/aws-cli"]
+description = "Official command-line tool for Amazon Web Services."
+apt = { package_name = "awscli" }
+dnf = { package_name = "awscli" }
+pacman = { package_name = "aws-cli" }
+uvx = { package_name = "awscli" }
+
+["@cli/bat"]
+description = "A cat(1) clone with syntax highlighting and Git integration."
+apt = { package_name = "bat" }
+dnf = { package_name = "bat" }
+pacman = { package_name = "bat" }
+
+["@media/blender"]
+description = "A professional free and open-source 3D computer graphics software."
+apt = { package_name = "blender" }
+dnf = { package_name = "blender" }
+pacman = { package_name = "blender" }
+snap = { package_name = "blender", extra_args = "--classic" }
+
+["@cli/bottom"]
+description = "A cross-platform graphical process/system monitor with a customizable interface."
+apt = { package_name = "bottom" }
+dnf = { package_name = "bottom" }
+pacman = { package_name = "bottom" }
+cargo = { package_name = "bottom" }
+
+["@apps/brave-browser"]
+description = "A free and open-source web browser developed by Brave Software, Inc."
+snap = { package_name = "brave" }
+
+["@dev/cargo"]
+description = "The Rust package manager."
+apt = { package_name = "cargo" }
+dnf = { package_name = "cargo" }
+pacman = { package_name = "cargo" }
+
+["@apps/cheese"]
+description = "A webcam application to take photos and videos."
+apt = { package_name = "cheese" }
+dnf = { package_name = "cheese" }
+pacman = { package_name = "cheese" }
+
+["@apps/chromium"]
+description = "Open-source web browser project from which Google Chrome draws its source code."
+apt = { package_name = "chromium-browser" }
+dnf = { package_name = "chromium" }
+pacman = { package_name = "chromium" }
+snap = { package_name = "chromium" }
+
+["@net/curl"]
+description = "Command-line tool for transferring data with URL syntax."
+apt = { package_name = "curl" }
+dnf = { package_name = "curl" }
+pacman = { package_name = "curl" }
+
+["@db/dbeaver"]
+description = "Free multi-platform database tool for developers, database administrators, analysts and all people who need to work with databases."
+snap = { package_name = "dbeaver-ce" }
+
+["@apps/discord"]
+description = "A proprietary freeware VoIP application and digital distribution platform."
+snap = { package_name = "discord" }
+flatpak = { package_name = "com.discordapp.Discord" }
+
+["@dev/docker"]
+description = "The Docker containerization engine."
+script = { source_url = "https://get.docker.com" }
+apt = { package_name = "docker-ce" }
+dnf = { package_name = "docker-ce" }
+pacman = { package_name = "docker" }
+
+["@dev/docker-compose"]
+description = "Tool for defining and running multi-container Docker applications."
+apt = { package_name = "docker-compose-plugin" }
+dnf = { package_name = "docker-compose" }
+pacman = { package_name = "docker-compose" }
+
+["@dev/dotnet-sdk"]
+description = "The .NET SDK is a set of libraries and tools that allow developers to create .NET applications and libraries."
+apt = { package_name = "dotnet-sdk-8.0" }
+dnf = { package_name = "dotnet-sdk-8.0" }
+pacman = { package_name = "dotnet-sdk" }
+snap = { package_name = "dotnet-sdk", extra_args = "--classic" }
+
+["@db/duckdb-cli"]
+description = "An in-process SQL OLAP database management system."
+uvx = { package_name = "duckdb-cli" }
+
+["@cli/dust"]
+description = "A more intuitive version of du in rust."
+cargo = { package_name = "du-dust" }
+apt = { package_name = "dust" }
+dnf = { package_name = "dust" }
+pacman = { package_name = "dust" }
+
+["@cli/exa"]
+description = "A modern replacement for ls."
+apt = { package_name = "exa" }
+dnf = { package_name = "exa" }
+pacman = { package_name = "exa" }
+
+["@cli/fd"]
+description = "A simple, fast and user-friendly alternative to 'find'."
+apt = { package_name = "fd-find" }
+dnf = { package_name = "fd-find" }
+pacman = { package_name = "fd" }
+cargo = { package_name = "fd-find" }
+
+["@design/figma-linux"]
+description = "The unofficial Figma desktop application for Linux."
+snap = { package_name = "figma-linux" }
+
+["@net/filezilla"]
+description = "A free and open-source, cross-platform FTP application."
+apt = { package_name = "filezilla" }
+dnf = { package_name = "filezilla" }
+pacman = { package_name = "filezilla" }
+
+["@apps/firefox"]
+description = "A free and open-source web browser developed by the Mozilla Foundation."
+apt = { package_name = "firefox" }
+dnf = { package_name = "firefox" }
+pacman = { package_name = "firefox" }
+snap = { package_name = "firefox" }
+
+["@cli/fish"]
+description = "A smart and user-friendly command-line shell."
+apt = { package_name = "fish" }
+dnf = { package_name = "fish" }
+pacman = { package_name = "fish" }
+
+["@apps/flameshot"]
+description = "Powerful yet simple to use screenshot software."
+apt = { package_name = "flameshot" }
+dnf = { package_name = "flameshot" }
+pacman = { package_name = "flameshot" }
+snap = { package_name = "flameshot" }
+
+["@sys/flatpak"]
+description = "A system for building, distributing, and running sandboxed desktop applications on Linux."
+apt = { package_name = "flatpak" }
+dnf = { package_name = "flatpak" }
+pacman = { package_name = "flatpak" }
+
+["@google/gemini-cli"]
+description = "Command-line interface for Google Gemini."
+npm = { package_name = "@google/gemini-cli" }
+
+["@dev/gh"]
+description = "GitHub's official command-line tool."
+apt = { package_name = "gh" }
+dnf = { package_name = "gh" }
+pacman = { package_name = "github-cli" }
+snap = { package_name = "gh" }
+
+["@media/gimp"]
+description = "A free and open-source raster graphics editor."
+apt = { package_name = "gimp" }
+dnf = { package_name = "gimp" }
+pacman = { package_name = "gimp" }
+snap = { package_name = "gimp" }
+
+["@dev/git"]
+description = "A free and open source distributed version control system."
+apt = { package_name = "git" }
+dnf = { package_name = "git" }
+pacman = { package_name = "git" }
+
+["@editors/gedit"]
+description = "The default text editor of the GNOME desktop environment."
+apt = { package_name = "gedit" }
+dnf = { package_name = "gedit" }
+pacman = { package_name = "gedit" }
+
+["@sci/gnuplot"]
+description = "A command-line and GUI program that can generate two- and three-dimensional plots of functions, data, and data fits."
+apt = { package_name = "gnuplot" }
+dnf = { package_name = "gnuplot" }
+pacman = { package_name = "gnuplot" }
+
+["@dev/go"]
+description = "The Go programming language."
+apt = { package_name = "golang-go" }
+dnf = { package_name = "golang" }
+pacman = { package_name = "go" }
+snap = { package_name = "go", extra_args = "--classic" }
+
+["@apps/google-chrome"]
+description = "A cross-platform web browser developed by Google."
+script = { source_url = "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb" }
+
+["@sys/gparted"]
+description = "A free partition editor for graphically managing your disk partitions."
+apt = { package_name = "gparted" }
+dnf = { package_name = "gparted" }
+pacman = { package_name = "gparted" }
+
+["@dev/gradle"]
+description = "A build automation tool for multi-language software development."
+apt = { package_name = "gradle" }
+dnf = { package_name = "gradle" }
+pacman = { package_name = "gradle" }
+snap = { package_name = "gradle", extra_args = "--classic" }
+
+["@apps/grafana"]
+description = "The open-source platform for monitoring and observability."
+snap = { package_name = "grafana" }
+
+["@cli/htop"]
+description = "An interactive process viewer for Unix systems."
+apt = { package_name = "htop" }
+dnf = { package_name = "htop" }
+pacman = { package_name = "htop" }
+
+["@net/httpie"]
+description = "A command-line HTTP client. User-friendly curl alternative with intuitive UI, JSON support, syntax highlighting, wget-like downloads, extensions, etc."
+apt = { package_name = "httpie" }
+dnf = { package_name = "httpie" }
+pacman = { package_name = "httpie" }
+uvx = { package_name = "httpie" }
+
+["@dev/hugo"]
+description = "A fast and flexible static site generator."
+apt = { package_name = "hugo" }
+dnf = { package_name = "hugo" }
+pacman = { package_name = "hugo" }
+snap = { package_name = "hugo" }
+
+["@design/inkscape"]
+description = "A professional vector graphics editor for Linux, Windows and macOS."
+apt = { package_name = "inkscape" }
+dnf = { package_name = "inkscape" }
+pacman = { package_name = "inkscape" }
+snap = { package_name = "inkscape" }
+
+["@dev/insomnia"]
+description = "The open-source API client and design platform."
+snap = { package_name = "insomnia" }
+
+["@dev/intellij-idea-community"]
+description = "The Community Edition of IntelliJ IDEA, a Java IDE."
+snap = { package_name = "intellij-idea-community", extra_args = "--classic" }
+
+["@cli/jq"]
+description = "A lightweight and flexible command-line JSON processor."
+apt = { package_name = "jq" }
+dnf = { package_name = "jq" }
+pacman = { package_name = "jq" }
+
+["@media/kdenlive"]
+description = "A free and open-source video editor."
+apt = { package_name = "kdenlive" }
+dnf = { package_name = "kdenlive" }
+pacman = { package_name = "kdenlive" }
+snap = { package_name = "kdenlive" }
+
+["@apps/keepassxc"]
+description = "A cross-platform community-driven port of the Windows application KeePass Password Safe."
+apt = { package_name = "keepassxc" }
+dnf = { package_name = "keepassxc" }
+pacman = { package_name = "keepassxc" }
+snap = { package_name = "keepassxc" }
+
+["@cli/kitty"]
+description = "A fast, feature-rich, GPU-based terminal emulator."
+apt = { package_name = "kitty" }
+dnf = { package_name = "kitty" }
+pacman = { package_name = "kitty" }
+
+["@cloud/kubectl"]
+description = "The Kubernetes command-line tool, kubectl, allows you to run commands against Kubernetes clusters."
+apt = { package_name = "kubectl" }
+dnf = { package_name = "kubernetes-client" }
+pacman = { package_name = "kubectl" }
+snap = { package_name = "kubectl", extra_args = "--classic" }
+
+["@apps/libreoffice"]
+description = "A free and open-source office productivity software suite."
+apt = { package_name = "libreoffice" }
+dnf = { package_name = "libreoffice" }
+pacman = { package_name = "libreoffice-fresh" }
+
+["@cli/lsd"]
+description = "The next gen ls command."
+apt = { package_name = "lsd" }
+dnf = { package_name = "lsd" }
+pacman = { package_name = "lsd" }
+cargo = { package_name = "lsd" }
+
+["@dev/maven"]
+description = "A build automation tool used primarily for Java projects."
+apt = { package_name = "maven" }
+dnf = { package_name = "maven" }
+pacman = { package_name = "maven" }
+
+["@dev/meld"]
+description = "A visual diff and merge tool."
+apt = { package_name = "meld" }
+dnf = { package_name = "meld" }
+pacman = { package_name = "meld" }
+
+["@editors/micro"]
+description = "A modern and intuitive terminal-based text editor."
+apt = { package_name = "micro" }
+dnf = { package_name = "micro" }
+pacman = { package_name = "micro" }
+snap = { package_name = "micro", extra_args = "--classic" }
+
+["@cli/neofetch"]
+description = "A command-line system information tool."
+apt = { package_name = "neofetch" }
+dnf = { package_name = "neofetch" }
+pacman = { package_name = "neofetch" }
+
+["@editors/neovim"]
+description = "A hyperextensible Vim-based text editor."
+apt = { package_name = "neovim" }
+dnf = { package_name = "neovim" }
+pacman = { package_name = "neovim" }
+snap = { package_name = "nvim", extra_args = "--classic" }
+
+["@net/net-tools"]
+description = "A collection of base networking utilities for Linux."
+apt = { package_name = "net-tools" }
+dnf = { package_name = "net-tools" }
+pacman = { package_name = "net-tools" }
+
+["@apps/nextcloud-desktop"]
+description = "The desktop synchronization client for Nextcloud."
+apt = { package_name = "nextcloud-desktop" }
+dnf = { package_name = "nextcloud-client" }
+pacman = { package_name = "nextcloud-client" }
+
+["@dev/nodejs"]
+description = "A JavaScript runtime built on Chrome's V8 JavaScript engine."
+apt = { package_name = "nodejs" }
+dnf = { package_name = "nodejs" }
+pacman = { package_name = "nodejs" }
+snap = { package_name = "node", extra_args = "--classic" }
+
+["@dev/npm"]
+description = "A package manager for the JavaScript programming language."
+apt = { package_name = "npm" }
+dnf = { package_name = "npm" }
+pacman = { package_name = "npm" }
+
+["@media/obs-studio"]
+description = "Free and open source software for video recording and live streaming."
+apt = { package_name = "obs-studio" }
+dnf = { package_name = "obs-studio" }
+pacman = { package_name = "obs-studio" }
+snap = { package_name = "obs-studio" }
+
+["@sci/octave"]
+description = "A high-level language, primarily intended for numerical computations."
+apt = { package_name = "octave" }
+dnf = { package_name = "octave" }
+pacman = { package_name = "octave" }
+
+["@apps/okular"]
+description = "A multi-platform document viewer developed by the KDE community."
+apt = { package_name = "okular" }
+dnf = { package_name = "okular" }
+pacman = { package_name = "okular" }
+
+["@net/openssh"]
+description = "Premier connectivity tool for remote login with the SSH protocol."
+apt = { package_name = "openssh-client" }
+dnf = { package_name = "openssh-clients" }
+pacman = { package_name = "openssh" }
+
+["@utils/p7zip"]
+description = "A file archiver with a high compression ratio."
+apt = { package_name = "p7zip-full" }
+dnf = { package_name = "p7zip" }
+pacman = { package_name = "p7zip" }
+
+["@text/pandoc"]
+description = "A universal document converter."
+apt = { package_name = "pandoc" }
+dnf = { package_name = "pandoc" }
+pacman = { package_name = "pandoc" }
+
+["@cli/peco"]
+description = "Simplistic interactive filtering tool."
+apt = { package_name = "peco" }
+dnf = { package_name = "peco" }
+pacman = { package_name = "peco" }
+
+["@media/pinta"]
+description = "A free, open source program for drawing and image editing."
+apt = { package_name = "pinta" }
+dnf = { package_name = "pinta" }
+pacman = { package_name = "pinta" }
+
+["@dev/pipx"]
+description = "Install and Run Python Applications in Isolated Environments."
+apt = { package_name = "pipx" }
+dnf = { package_name = "pipx" }
+pacman = { package_name = "python-pipx" }
+uvx = { package_name = "pipx" }
+
+["@dev/postman"]
+description = "The collaboration platform for API development."
+snap = { package_name = "postman" }
+
+["@cli/powershell"]
+description = "A task automation and configuration management framework from Microsoft."
+snap = { package_name = "powershell", extra_args = "--classic" }
+
+["@dev/prettier"]
+description = "An opinionated code formatter."
+npm = { package_name = "prettier" }
+
+["@cli/procs"]
+description = "A modern replacement for ps written in Rust."
+apt = { package_name = "procs" }
+dnf = { package_name = "procs" }
+pacman = { package_name = "procs" }
+cargo = { package_name = "procs" }
+
+["@dev/python"]
+description = "The Python programming language."
+apt = { package_name = "python3" }
+dnf = { package_name = "python3" }
+pacman = { package_name = "python" }
+
+["@sci/r-base"]
+description = "A language and environment for statistical computing and graphics."
+apt = { package_name = "r-base" }
+dnf = { package_name = "R" }
+pacman = { package_name = "r" }
+
+["@cli/ranger"]
+description = "A console file manager with VI key bindings."
+apt = { package_name = "ranger" }
+dnf = { package_name = "ranger" }
+pacman = { package_name = "ranger" }
+
+["@cli/rclone"]
+description = "A command-line program to manage files on cloud storage."
+apt = { package_name = "rclone" }
+dnf = { package_name = "rclone" }
+pacman = { package_name = "rclone" }
+
+["@apps/remmina"]
+description = "A remote desktop client for POSIX-based computer operating systems."
+apt = { package_name = "remmina" }
+dnf = { package_name = "remmina" }
+pacman = { package_name = "remmina" }
+snap = { package_name = "remmina" }
+
+["@cli/ripgrep"]
+description = "A line-oriented search tool that recursively searches your current directory for a regex pattern."
+apt = { package_name = "ripgrep" }
+dnf = { package_name = "ripgrep" }
+pacman = { package_name = "ripgrep" }
+cargo = { package_name = "ripgrep" }
+
+["@dev/ruff"]
+description = "An extremely fast Python linter and code formatter."
+uvx = { package_name = "ruff" }
+cargo = { package_name = "ruff-cli" }
+
+["@dev/rustc"]
+description = "The compiler for the Rust programming language."
+apt = { package_name = "rustc" }
+dnf = { package_name = "rust" }
+pacman = { package_name = "rust" }
+snap = { package_name = "rustup", extra_args = "--classic" }
+
+["@media/shotcut"]
+description = "A free and open-source, cross-platform video editing application."
+apt = { package_name = "shotcut" }
+dnf = { package_name = "shotcut" }
+pacman = { package_name = "shotcut" }
+snap = { package_name = "shotcut", extra_args = "--classic" }
+
+["@apps/signal-desktop"]
+description = "A cross-platform centralized encrypted messaging service."
+snap = { package_name = "signal-desktop" }
+
+["@apps/slack"]
+description = "A proprietary business communication platform."
+snap = { package_name = "slack", extra_args = "--classic" }
+
+["@sys/snapd"]
+description = "The background service that manages and maintains snaps."
+apt = { package_name = "snapd" }
+dnf = { package_name = "snapd" }
+pacman = { package_name = "snapd" }
+
+["@apps/spotify"]
+description = "A digital music, podcast, and video service."
+snap = { package_name = "spotify" }
+
+["@db/sqlite3"]
+description = "A C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine."
+apt = { package_name = "sqlite3" }
+dnf = { package_name = "sqlite" }
+pacman = { package_name = "sqlite" }
+
+["@cli/starship"]
+description = "The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
+snap = { package_name = "starship" }
+cargo = { package_name = "starship" }
+
+["@editors/sublime-text"]
+description = "A sophisticated text editor for code, markup and prose."
+snap = { package_name = "sublime-text", extra_args = "--classic" }
+
+["@apps/telegram-desktop"]
+description = "A cloud-based instant messaging and voice over IP service."
+apt = { package_name = "telegram-desktop" }
+dnf = { package_name = "telegram-desktop" }
+pacman = { package_name = "telegram-desktop" }
+snap = { package_name = "telegram-desktop" }
+
+["@cloud/terraform"]
+description = "An open-source infrastructure as code software tool."
+snap = { package_name = "terraform" }
+
+["@cli/terminator"]
+description = "A terminal emulator which supports multiple terminals in one window."
+apt = { package_name = "terminator" }
+dnf = { package_name = "terminator" }
+pacman = { package_name = "terminator" }
+
+["@text/texlive-full"]
+description = "A comprehensive TeX document production system."
+apt = { package_name = "texlive-full" }
+dnf = { package_name = "texlive-scheme-full" }
+pacman = { package_name = "texlive-most" }
+
+["@cli/tldr"]
+description = "Collaborative cheatsheets for console commands."
+apt = { package_name = "tldr" }
+dnf = { package_name = "tldr" }
+pacman = { package_name = "tldr" }
+npm = { package_name = "tldr" }
+
+["@cli/tmux"]
+description = "A terminal multiplexer."
+apt = { package_name = "tmux" }
+dnf = { package_name = "tmux" }
+pacman = { package_name = "tmux" }
+
+["@cli/tree"]
+description = "A recursive directory listing command."
+apt = { package_name = "tree" }
+dnf = { package_name = "tree" }
+pacman = { package_name = "tree" }
+
+["@sys/ufw"]
+description = "Uncomplicated Firewall, a program for managing a netfilter firewall."
+apt = { package_name = "ufw" }
+dnf = { package_name = "ufw" }
+pacman = { package_name = "ufw" }
+
+["@dev/vagrant"]
+description = "A tool for building and managing virtual machine environments in a single workflow."
+apt = { package_name = "vagrant" }
+dnf = { package_name = "vagrant" }
+pacman = { package_name = "vagrant" }
+
+["@media/vlc"]
+description = "A free and open-source, portable, cross-platform media player software and streaming media server."
+apt = { package_name = "vlc" }
+dnf = { package_name = "vlc" }
+pacman = { package_name = "vlc" }
+snap = { package_name = "vlc" }
+
+["@dev/vscode"]
+description = "Visual Studio Code, a code editor redefined and optimized for building and debugging modern web and cloud applications."
+snap = { package_name = "code", extra_args = "--classic" }
+pacman = { package_name = "code" }
+
+["@net/wget"]
+description = "A computer program that retrieves content from web servers."
+apt = { package_name = "wget" }
+dnf = { package_name = "wget" }
+pacman = { package_name = "wget" }
+
+["@net/wireshark"]
+description = "A free and open-source packet analyzer."
+apt = { package_name = "wireshark" }
+dnf = { package_name = "wireshark" }
+pacman = { package_name = "wireshark" }
+
+["@cli/zellij"]
+description = "A terminal workspace with batteries included."
+cargo = { package_name = "zellij" }
+snap = { package_name = "zellij", extra_args = "--classic" }
+
+["@cli/zsh"]
+description = "A shell designed for interactive use, although it is also a powerful scripting language."
+apt = { package_name = "zsh" }
+dnf = { package_name = "zsh" }
+pacman = { package_name = "zsh" }
+
+["@apps/zoom"]
+description = "A proprietary videotelephony software program developed by Zoom Video Communications."
+snap = { package_name = "zoom-client" }
